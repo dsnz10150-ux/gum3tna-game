@@ -1,0 +1,6 @@
+{
+  "name": "جمعتنا الذهبية",
+  "description": "لعبة ثقافية تفاعلية فاخرة للجمعات العائلية بأسئلة ذكية ومقاطع صوتية وبصرية ولعبة الحروف.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
